@@ -1,6 +1,6 @@
 # Session 5: Text Processing
 
-[Session Slides](Text processing Session 5.pdf)
+[Session Slides](https://github.com/Open-Source-Community/Linux_Material_27/blob/master/Beginners/session5/Text Processing Slides.pdf)
 
 
 A very simple overview of processing text from the Linux terminal.

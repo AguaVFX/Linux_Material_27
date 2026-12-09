@@ -1,0 +1,11 @@
+# Level 1 → 1242
+grep -c 'On Leave' records.txt
+
+# Level 2 → Present
+grep '2025-07-20' records.txt
+
+# Level 3 → 6779 5282 6472 8208
+sort mixed.txt | uniq -d
+
+# Level 4 → Irene
+grep -v '@' mixed.txt | grep -oE '[A-Z][a-z]+ [A-Z][a-z]' mixed.txt |cut -d ' ' -f 1|sort|uniq -c
